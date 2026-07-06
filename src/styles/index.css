@@ -1,0 +1,105 @@
+@import "tailwindcss";
+
+@theme {
+  /* Orion Technologies brand palette — deep navy + cyan */
+  --color-brand-50: #e6fbff;
+  --color-brand-100: #c3f3ff;
+  --color-brand-200: #8fe8ff;
+  --color-brand-300: #4fd8ff;
+  --color-brand-400: #18c4f0;
+  --color-brand-500: #00aedb;
+  --color-brand-600: #0089b3;
+  --color-brand-700: #036a8c;
+  --color-brand-800: #07496b;
+  --color-brand-900: #0a1f5c;
+
+  --color-accent-400: #ff8a3d;
+  --color-accent-500: #ff7a1a;
+  --color-accent-600: #e8650a;
+
+  --color-ink-50: #f4f6fb;
+  --color-ink-100: #e3e7f3;
+  --color-ink-200: #c5cce4;
+  --color-ink-400: #7b87b3;
+  --color-ink-600: #495080;
+  --color-ink-800: #161c40;
+  --color-ink-900: #0a0e2e;
+  --color-ink-950: #050818;
+
+  --font-display: "Sora", "Inter", system-ui, sans-serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+
+  --shadow-glow: 0 0 0 1px rgba(0,174,219,0.18), 0 8px 30px -8px rgba(0,174,219,0.4);
+  --shadow-glow-amber: 0 0 0 1px rgba(255,122,26,0.2), 0 8px 30px -8px rgba(255,122,26,0.45);
+}
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  color-scheme: dark;
+  --surface-glass: rgba(255,255,255,0.04);
+  --surface-glass-strong: rgba(255,255,255,0.08);
+  --surface-text-primary: #f4f6fb;
+  --surface-text-secondary: #c5cce4;
+  --surface-border: rgba(255,255,255,0.08);
+  --surface-bg: #050818;
+}
+
+:root.light {
+  color-scheme: light;
+  --surface-glass: rgba(15, 23, 42, 0.05);
+  --surface-glass-strong: rgba(15, 23, 42, 0.08);
+  --surface-text-primary: #0f172a;
+  --surface-text-secondary: #334155;
+  --surface-border: rgba(15, 23, 42, 0.08);
+  --surface-bg: #f8fafc;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--surface-bg);
+  color: var(--surface-text-primary);
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--surface-bg);
+  color: var(--surface-text-primary);
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: var(--color-brand-500);
+  color: white;
+}
+
+.glass {
+  background: var(--surface-glass);
+  backdrop-filter: blur(16px) saturate(140%);
+  border: 1px solid var(--surface-border);
+}
+
+.glass-light {
+  background: rgba(255,255,255,0.65);
+  backdrop-filter: blur(16px) saturate(140%);
+  border: 1px solid rgba(15,23,42,0.06);
+}
+
+.text-gradient {
+  background: linear-gradient(90deg, var(--color-brand-300), var(--color-accent-400));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
