@@ -20,7 +20,7 @@ const slides: VideoSlide[] = [
     description: 'Built for harsh conveyor loads, long duty cycles, and low-maintenance performance.',
     ctaLabel: 'Explore idlers',
     ctaHref: '/products',
-    videoUrl: '/src/assets/sample.mp4',
+    videoUrl: '/assets/sample.mp4',
   }
 ]
 
@@ -106,7 +106,7 @@ export function VideoScrollSlider() {
             />
             <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(3,7,18,0.84)_0%,rgba(3,7,18,0.42)_45%,rgba(3,7,18,0.12)_100%)]" />
             <div className="absolute inset-x-0 top-0 flex items-center justify-between p-4 text-[11px] uppercase tracking-[0.35em] text-ink-100/90 sm:p-6">
-              <span>Scroll-driven reel</span>
+              
               <span>
                 {String(index + 1).padStart(2, '0')} / {String(slides.length).padStart(2, '0')}
               </span>
