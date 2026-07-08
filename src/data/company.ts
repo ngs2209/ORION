@@ -1,3 +1,5 @@
+import impactIdlersImage from '../assets/impact-idlers.png'
+
 export const company = {
   name: 'ORION TECHNOLOGIES',
   tagline: 'Excellent Transmission Solution',
@@ -14,6 +16,7 @@ export const products = [
     name: 'Impact Idlers',
     tag: 'Shock Absorbing',
     gradient: 'from-brand-700 to-brand-900',
+    image: impactIdlersImage,
     description:
       'Rubber-disc impact idlers designed to absorb loading-point shock and protect the belt from damage at feed zones.',
   },

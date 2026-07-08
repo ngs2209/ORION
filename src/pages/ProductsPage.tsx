@@ -51,6 +51,14 @@ export function ProductsPage() {
                   className="group relative h-full overflow-hidden rounded-2xl border border-ink-200/10"
                 >
                   <div className={`relative h-44 bg-gradient-to-br ${p.gradient} flex items-end p-6`}>
+                    {p.image ? (
+                      <img
+                        src={p.image}
+                        alt={p.name}
+                        className="absolute inset-0 h-full w-full object-cover"
+                      />
+                    ) : null}
+                    {p.image ? <div className="absolute inset-0 bg-gradient-to-t from-ink-950/85 via-ink-950/20 to-transparent" /> : null}
                     <div className="absolute inset-0 bg-[radial-gradient(circle_at_70%_20%,rgba(255,255,255,0.12),transparent_60%)]" />
                     <div className="relative z-10">
                       <span className="text-xs font-medium text-accent-300">{p.tag}</span>

@@ -20,7 +20,7 @@ const slides: VideoSlide[] = [
     description: 'Built for harsh conveyor loads, long duty cycles, and low-maintenance performance.',
     ctaLabel: 'Explore idlers',
     ctaHref: '/products',
-    videoUrl: '/assets/sample.mp4',
+    videoUrl: '/src/assets/orion-home.mp4',
   }
 ]
 
